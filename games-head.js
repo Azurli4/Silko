@@ -1,0 +1,1 @@
+try{if(window.top===window.self){const home=new URL('./index.html',location.href);const params=new URLSearchParams(location.search);params.set('p','g');home.search=params.toString();location.replace(home.href)}}catch(e){}
